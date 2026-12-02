@@ -43,7 +43,7 @@ const SLIDE_DATA: Record<string, { image: string; tagline: string; buttonLabel: 
 
 const SLIDE_FIESTAS: HeroSlide = {
   image: "/ornament/slider/fiestas.jpg",
-  title: "En estas fiestas regala elegancia",
+  title: "Estas fiestas, regalá algo que permanezca",
   tagline: "Mirá nuestra selección de piezas ideales para regalar algo especial en Navidad.",
   href: "/navidad",
   buttonLabel: "Productos destacados",
