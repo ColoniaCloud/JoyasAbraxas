@@ -10,11 +10,11 @@ import NavidadEscena from "@/components/navidad-escena";
 export const metadata: Metadata = {
   title: "Productos destacados de Fiestas | Abraxas Joyería",
   description:
-    "Diez piezas de plata elegidas para regalar estas Fiestas: colgantes, anillos, caravanas y brazaletes artesanales.",
+    "Piezas de plata seleccionadas para que estas Fiestas hagas ese regalo especial y perdurable: colgantes, anillos, caravanas y brazaletes artesanales.",
   alternates: { canonical: "/navidad" },
   openGraph: {
     title: "Productos destacados de Fiestas | Abraxas Joyería",
-    description: "Diez piezas de plata elegidas para regalar estas Fiestas.",
+    description: "Piezas de plata seleccionadas para un regalo especial y perdurable estas Fiestas.",
     url: "/navidad",
   },
 };
@@ -113,7 +113,7 @@ export default async function DestacadosPage() {
           Productos destacados
         </h1>
         <p className="mx-auto mt-5 max-w-[46ch] text-[15px] leading-relaxed text-[var(--color-ink)]/75 md:text-base">
-          Diez piezas de plata que elegimos para regalar estas Fiestas: colgantes, anillos, caravanas y un brazalete.
+          Piezas de plata seleccionadas para que estas Fiestas hagas ese regalo especial y perdurable que buscás: colgantes, anillos, caravanas y un brazalete.
         </p>
       </header>
 
